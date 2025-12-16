@@ -160,3 +160,4 @@ Projeto desenvolvido para EQTL Vision - Weblytics
 **Min Android**: 7.0 (API 24)
 # EQT-VISION
 # EQT-VISION
+# EQT-VISION-ANDROID
