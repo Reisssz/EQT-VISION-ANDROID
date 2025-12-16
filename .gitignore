@@ -1,0 +1,37 @@
+# Build
+build/
+*.apk
+*.aab
+
+# Gradle
+.gradle/
+gradle-app.setting
+
+# Android Studio
+.idea/
+*.iml
+.local/
+.cxx/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Local properties
+local.properties
+
+# Keystores
+*.keystore
+*.jks
+
+# Modelos grandes (tratar com Git LFS)
+*.tflite
+*.pb
+*.h5*.tflite
+app/src/main/assets/models/*.tflite
+*.tflite
+app/src/main/assets/models/
+*.tflite
+*.pb
+*.weights
+models/

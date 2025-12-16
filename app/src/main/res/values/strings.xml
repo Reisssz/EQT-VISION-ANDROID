@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EQTL Vision</string>
+    <string name="loading_models">Carregando modelos…</string>
+    <string name="model_loading_progress">Carregando modelo %1$d de %2$d</string>
+    <string name="models_loaded">Modelos carregados!</string>
+    <string name="models_error">Erro ao carregar modelos</string>
+    <string name="camera_permission_required">Permissão de câmera necessária</string>
+    <string name="camera_permission_denied">Permissão negada. Habilite nas configurações.</string>
+    <string name="fps_label">FPS: %1$.1f</string>
+    <string name="confidence_label">Conf: %1$.0f%%</string>
+    <string name="latency_label">Latência: %1$dms</string>
+    <string name="reading_label">Leitura</string>
+    <string name="no_reading">---</string>
+    <string name="capture_button">Capturar</string>
+    <string name="processing">Processando…</string>
+    <string name="device_info">Dispositivo: %1$s</string>
+    <string name="gpu_enabled">GPU: Ativada</string>
+    <string name="gpu_disabled">GPU: Desativada</string>
+    <string name="grade_a">Grau A - Alta Confiança</string>
+    <string name="grade_b">Grau B - Média Confiança</string>
+    <string name="grade_c">Grau C - Baixa Confiança</string>
+    <string name="detections_count">Detecções: %1$d</string>
+</resources>
