@@ -159,3 +159,4 @@ Projeto desenvolvido para EQTL Vision - Weblytics
 **Build Target**: Android 14 (API 34)  
 **Min Android**: 7.0 (API 24)
 # EQT-VISION
+# EQT-VISION
